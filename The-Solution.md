@@ -1,0 +1,1 @@
+The solution considers Users & Those Impacted as well as the Project itself
