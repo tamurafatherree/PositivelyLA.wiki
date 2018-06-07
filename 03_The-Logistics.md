@@ -1,1 +1,9 @@
-Logistics includes Key Activities, Key Resources, and Partners
+## Key Activities
+
+***
+
+## Key Resources
+
+***
+ 
+## Partners
