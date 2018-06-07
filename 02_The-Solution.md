@@ -11,15 +11,15 @@
 
 ## Project
 
-* ** What will we create for the user?**
-*** How is this addressing the Problem Statement and the Users?**
-*** What are the goals and metrics for success of this project in the next 3 months, 6 months, 1 y**ear?
+* **What will we create for the user?**
+* **How is this addressing the Problem Statement and the Users?**
+* **What are the goals and metrics for success of this project in the next 3 months, 6 months, 1 year?**
 
 ***
 
 ## Features & Benefits
 
-*** What will your app/project/tool do?**
-*** What are the core essential features/components required for this project to be successful?**
-*** How does each feature address a need or goal in your user stories/personas?**
-*** How will it provide benefits?**
+* **What will your app/project/tool do?**
+* **What are the core essential features/components required for this project to be successful?**
+* **How does each feature address a need or goal in your user stories/personas?**
+* **How will it provide benefits?**
