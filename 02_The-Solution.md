@@ -1,7 +1,7 @@
 ## Users & Those Impacted
 
 * **Who will use this app/project/tool?**
-Create personas or user stories based on archetypes of your target audience
+* **Create personas or user stories based on archetypes of your target audience**
 Who will this project affect and how?
 Who is the primary beneficiary?
 Where could you encounter users for feedback?
