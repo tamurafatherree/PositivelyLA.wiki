@@ -15,8 +15,8 @@ I suspect the answer may be different based on the users regular proximity to th
 * **What are the primary challenges?**
 
 The primary challenges are:
-* Where to find valid points of interest?
-* How will we keep the data fresh?
-* Will there be enough interest to make this a viable project?
+  1.  Where to find valid points of interest?
+  2.  How will we keep the data fresh?
+  3.  Will there be enough interest to make this a viable project?
 
  
