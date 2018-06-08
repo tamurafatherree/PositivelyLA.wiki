@@ -12,6 +12,11 @@
 ## Project
 
 * **What will we create for the user?**
+
+We will create a web map application that shows various Points of Interests (POI) in South Los Angeles (SOLA). 
+Each POI will include facts, trivia, and photos. 
+Users will be able to comment (and possibly contribute) on each POI 
+
 * **How is this addressing the Problem Statement and the Users?**
 * **What are the goals and metrics for success of this project in the next 3 months, 6 months, 1 year?**
 
