@@ -48,5 +48,6 @@ The features will be developed based on the user stories (see issues labeled use
 
 * **How will it provide benefits?**
 
-The benefits of this project are based on users gaining insights and information about the target area - SOLA \
+The product benefits users by providing insights and information about the target area \
+Facts and figures will be easily accessible \
 The product also benefits users by allowing them to contribute to the narrative about the area
