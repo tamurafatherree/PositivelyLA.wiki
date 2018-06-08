@@ -23,11 +23,11 @@ The problem we are trying to address is the negative perception of SOLA.  This p
 
 * **What are the goals and metrics for success of this project in the next 3 months, 6 months, 1 year?**
 
-0-1  - continue exploring feasibility of project
-1-2  - research data and other resources; identify potential partner agencies        
-2-3  - develop beta product
-3-4  - conduct user research and finalize UI
-4-6  - build, deploy, and test V.1
+0-1  - draft product layout and features \
+1-2  - research data and other resources; identify potential partner agencies     
+2-3  - develop working prototype \
+3-4  - conduct user research and finalize UI \
+4-6  - build, deploy, and test V.1 \
 6-7  - evaluate progress with team; document lessons-learned; transfer or sunset project
 
 ***
@@ -35,6 +35,18 @@ The problem we are trying to address is the negative perception of SOLA.  This p
 ## Features & Benefits
 
 * **What will your app/project/tool do?**
+
+This product will be allow users to lookup POI on a map and discover facts, photos, and other information 
+
 * **What are the core essential features/components required for this project to be successful?**
+
+An easily searchable map is the main component of this product
+
 * **How does each feature address a need or goal in your user stories/personas?**
+
+The features will be developed based on the user stories (see issues labeled user story) 
+
 * **How will it provide benefits?**
+
+The benefits of this project are based on users gaining insights and information about the target area - SOLA \
+The product also benefits users by allowing them to contribute to the narrative about the area
