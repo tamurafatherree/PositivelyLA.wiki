@@ -30,7 +30,7 @@ Allow 6-12 hours to complete planning canvas prior to actual start of project
 2-3  - develop working prototype \
 3-4  - conduct user research and finalize UI \
 4-6  - build, deploy, and test V.1 \
-6-7  - evaluate progress with team; document lessons-learned; transfer or sunset project
+6-9  - evaluate progress with team; document lessons-learned; transfer or sunset project
 
 
 ***
