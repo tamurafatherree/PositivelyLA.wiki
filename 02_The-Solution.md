@@ -10,6 +10,7 @@ Users interested in history will contribute to this product
 * **Create personas or user stories based on archetypes of your target audience**
 
 User stories are listed and labeled in the issues section of this repository \
+General user types:  community member, student, teacher, researcher
 
 * **Who will this project affect and how?**
 
@@ -23,7 +24,7 @@ The primary beneficiary of this product is the community of SOLA
 
 * **Where could you encounter users for feedback?**
 
-The product will have the ability to comment to encourage users to engage with each other
+The product will have the ability to post comments to encourage users to engage with each other
 
 
 ***
