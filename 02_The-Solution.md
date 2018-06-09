@@ -1,10 +1,29 @@
 ## Users & Those Impacted
 
 * **Who will use this app/project/tool?**
+
+This product will be used by anyone interested in learning more about SOLA \
+Students conducting research for projects will use this product \
+This product will be used in a classroom setting \
+Users interested in history will contribute to this product 
+
 * **Create personas or user stories based on archetypes of your target audience**
+
+User stories are listed and labeled in the issues section of this repository \
+
 * **Who will this project affect and how?**
+
+This product will affect the area of SOLA by encouraging positive reflection of the area \
+Users will be able to perform research into the are more efficiently \
+Users (history buffs) will be make valuable contributions to a product for an area that is traditionally under-represented
+
 * **Who is the primary beneficiary?**
+
+The primary beneficiary of this product is the community of SOLA
+
 * **Where could you encounter users for feedback?**
+
+The product will have the ability to comment to encourage users to engage with each other
 
 
 ***
