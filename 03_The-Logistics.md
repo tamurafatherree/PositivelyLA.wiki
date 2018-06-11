@@ -21,5 +21,13 @@
 ## Partners
 
 * **Who could help us create this project?**
+
+This project will primarily be created by the civic tech community at Hack for LA.  
+
 * **What existing organizations can help you obtain Key Resources?**
+
+The Los Angeles Public Library has information about historical landmarks in LA.  We should also check if our local universities have information about that would be useful for the project.  
+
 * **What other existing community groups will have an interest in bringing this project to life?**
+
+No information at this time.
