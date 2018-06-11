@@ -38,13 +38,9 @@ A proposed feature of this product is giving users the ability to contribute inf
 * **What resources are needed to complete the Key Activities for this project?**
 
 Team members to research and gather data \
-
 Designers for User Interface \
-
 Programmers (based on chosen technology) \
-
 GIS for map component \
-
 Liaison to local universities
 
 * **Will we need access to a dataset or subject matter expertise?**
